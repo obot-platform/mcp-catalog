@@ -1,0 +1,24 @@
+name: Poptin
+entryKey: obot-poptin
+serverUserType: singleUser
+shortDescription: Draft email campaigns, review popup and form performance, and build audience segments
+description: |
+  Draft email campaigns, review popup and form performance, and build audience segments in Poptin. See the [Poptin MCP setup guide](https://developers.poptin.com/docs/mcp) for connection details.
+
+  ## Features
+  - Prepare a campaign draft and select its audience
+  - Analyze email, popup, and form performance
+  - Manage existing popups and forms and build audience segments
+
+  ## What you'll need to connect
+  - A Poptin account with access to MCP
+  - OAuth sign-in to the Poptin account or subaccount you want to connect
+
+  Sending or scheduling an email campaign requires confirmation.
+metadata:
+  categories: Marketing,Email,SaaS & API Integrations
+icon: https://raw.githubusercontent.com/Poptin-LTD/Poptin-MCP/main/resources/poptin.png
+repoURL: https://developers.poptin.com/docs/mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.popt.in/mcp
