@@ -1,0 +1,19 @@
+name: CheapCarRent
+entryKey: obot-cheapcarrent
+serverUserType: singleUser
+shortDescription: Search car rental offers from local companies with live prices
+description: |
+  Search car rental offers from local rental companies by city or airport and rental dates, with live availability and prices. See the [CheapCarRent developer documentation](https://cheapcarent.com/developers) for supported locations and usage information.
+
+  ## Features
+  - List supported cities and airports (`list_locations`)
+  - Search available cars and prices for chosen pickup and return dates (`search_cars`)
+
+  This read-only connector does not require an account or API key and does not make bookings.
+metadata:
+  categories: Travel
+icon: https://cheapcarent.com/favicon.svg
+repoURL: https://cheapcarent.com/developers
+runtime: remote
+remoteConfig:
+  fixedURL: https://cheapcarent.com/mcp
