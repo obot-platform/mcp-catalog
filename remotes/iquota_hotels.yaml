@@ -1,0 +1,22 @@
+name: iQuota Hotels
+entryKey: obot-iquota-hotels
+serverUserType: singleUser
+shortDescription: Search, quote and book independent hotels, apartments and villas
+description: |
+  Search live availability and official rates of independent hotels, apartments and villas that contract directly with their owners, re-check the price and book on the traveler's explicit confirmation, with payment made at the property. See the official [iQuota developer guide](https://iquota.io/ai) for setup and usage information.
+
+  ## Features
+  - Search a destination and dates for properties with live availability and official rates
+  - Read a property's own photos, rooms, amenities, check-in times and payment terms
+  - Re-check the final price and cancellation policy of a room before booking
+  - Book a room on the traveler's confirmation; no card details are collected
+  - Get a secure link where the traveler views or cancels their booking on iquota.io
+
+  Search the destination "demo" to get a demonstration property where bookings are test bookings. No account or API key is required.
+metadata:
+  categories: Travel
+icon: https://iquota.io/static/icon-512.png
+repoURL: https://iquota.io/ai
+runtime: remote
+remoteConfig:
+  fixedURL: https://iquota.io/mcp
