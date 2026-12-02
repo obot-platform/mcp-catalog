@@ -31,18 +31,20 @@ metadata:
   categories: Data & Analytics
 icon: https://raw.githubusercontent.com/JacobiusMakes/parlay-api-mcp/cdfd4e41453d5f3878bf9b1ece6bb8dce0413809/mcpb/icon.png
 repoURL: https://github.com/JacobiusMakes/parlay-api-mcp#readme
-env:
+config:
   - key: PARLAYAPI_KEY
+    usage: env
     name: Your ParlayAPI account key
     required: false
     sensitive: true
     description: Your own account key. Leave blank for public discovery; account tools require a key and consume your account allowance.
   - key: PARLAYAPI_BASE_URL
+    usage: env
     name: ParlayAPI base URL
     value: https://parlay-api.com
     required: false
     sensitive: false
 runtime: uvx
 uvxConfig:
-  package: parlayapi-mcp==0.3.6
+  package: parlayapi-mcp==0.3.8
   command: parlayapi-mcp
