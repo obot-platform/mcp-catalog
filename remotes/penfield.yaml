@@ -1,0 +1,34 @@
+name: Penfield Memory
+entryKey: obot-penfield
+serverUserType: singleUser
+shortDescription: Find saved project decisions and open their source records across AI assistant sessions
+description: |
+  Search stored project decisions, facts, and working context through [Penfield's hosted MCP server](https://docs.penfield.app/mcp/mcp-integration/#connecting).
+
+  ## Features
+  - **Semantic Recall**: Search memories by meaning and retrieve relevant decisions, facts, and context
+  - **Knowledge Graph**: Traverse connected memories across projects, people, and decisions
+  - **Session Context**: Save and restore working context so a new conversation resumes where the last one stopped
+  - **Artifact Storage**: Store and retrieve files and structured artifacts alongside the memories that reference them
+
+  ## What you'll need to connect
+
+  **No setup required.** Authentication is handled through OAuth 2.1 in the browser. Connect and sign in to a Penfield account when prompted.
+metadata:
+  categories: Productivity, Developer Tools
+icon: https://avatars.githubusercontent.com/u/257361635?v=4
+repoURL: https://github.com/penfieldlabs/penfield-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.penfield.app/
+toolPreview:
+  - name: recall
+    description: Search stored memories by meaning and return the most relevant decisions, facts, and context for the current task.
+  - name: store
+    description: Save important information with context, reasoning, and evidence for later retrieval.
+  - name: reflect
+    description: Analyze recent activity to identify patterns, active topics, and insights across sessions.
+  - name: save_context
+    description: Save a working-context checkpoint so a future session can resume where this one stopped.
+  - name: explore
+    description: Traverse the knowledge graph to follow relationships between connected memories.
