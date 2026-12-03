@@ -1,0 +1,21 @@
+name: Revenue Scout
+entryKey: obot-revenue-scout
+shortDescription: Review sales leads, source posts, and pipeline activity for connected brands
+description: |
+  Review sales leads, read their original source posts, and see why they match a connected brand. See [Revenue Scout's agent setup guide](https://revenuescout.ai/product/agents) for connection and access details.
+
+  ## Features
+  - Find leads and read the evidence behind each match
+  - Review pipeline stages and lead activity
+  - Work within the brands and permissions selected for the connection
+
+  ## What you'll need to connect
+
+  Sign in to Revenue Scout when prompted and select the brands and permissions to grant.
+metadata:
+  categories: Business, SaaS & API Integrations
+icon: https://revenuescout.ai/apple-icon.png
+repoURL: https://revenuescout.ai/product/agents
+runtime: remote
+remoteConfig:
+  fixedURL: https://revenuescout.ai/api/mcp
