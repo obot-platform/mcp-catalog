@@ -1,0 +1,25 @@
+name: Importly
+entryKey: obot-importly
+serverUserType: singleUser
+shortDescription: Turn any video or audio link into transcripts, files, and metadata
+description: |
+  Turn video and audio links from YouTube, TikTok, X, Instagram, podcasts, and other sites into transcripts, downloadable files, and metadata. See the [Importly MCP docs](https://www.importly.io/docs/integrations/mcp) for setup, keys, and connection examples.
+
+  ## Features
+  - Transcribe a link with timestamped segments, from the media's own captions or speech-to-text when it has none
+  - Download the media as a file: full video, a chosen resolution, or audio only
+  - Read metadata such as title, duration, and thumbnail for a link
+  - Works from servers and agent sandboxes where these sites block requests
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Importly account**: Create one at [importly.io](https://www.importly.io) (free to try, no card). Sign in with OAuth, or set an `Authorization: Bearer <api-key>` header with a key from your Importly dashboard.
+
+metadata:
+  categories: Data & Analytics, Productivity, SaaS & API Integrations
+icon: https://www.importly.io/favicon.ico
+repoURL: https://www.importly.io/docs/integrations/mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.importly.io/mcp
