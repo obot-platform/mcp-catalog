@@ -50,7 +50,7 @@ config:
   description: The client secret of your OneLogin API (v2) credential.
 runtime: containerized
 containerizedConfig:
-  image: ghcr.io/obot-platform/mcp-images/onelogin:1.2.1-obot1
+  image: ghcr.io/obot-platform/mcp-images/onelogin:1.2.1-obot2
   port: 8099
   path: /
   args:
