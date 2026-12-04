@@ -1,0 +1,68 @@
+name: kosa8
+entryKey: obot-kosa8
+serverUserType: singleUser
+shortDescription: Run code, builds and servers in sealed microVM sandboxes with host-enforced egress rules and a signed audit log
+description: |
+  Create kosa8 Cloud sandboxes, run commands and Python in them, move files, open preview URLs, and snapshot or fork them through [kosa8's hosted MCP server](https://docs.kosa8.com/guides/cloud-mcp/).
+
+  ## Features
+  - **Sealed sandboxes**: Each sandbox is a microVM with its own kernel and disk; files under `/workspace` persist between commands
+  - **Commands and code**: Run shell commands (foreground or background) and Python in a stateful kernel
+  - **Files**: List, read, write and delete files without a shell
+  - **Previews**: Give a port in the sandbox its own private or public https URL
+  - **Snapshots and forks**: Save a sandbox and start copies from it, or fork a running one
+  - **GitHub**: Clone a connected repository into a sandbox and open a draft pull request with the changes
+  - **Controls**: Egress rules enforced on the host, secrets referred to by name, and every action written to a signed audit log
+
+  ## What you'll need to connect
+
+  **No Setup Required**: Sign in to kosa8 with OAuth when prompted. New accounts start on a free Starter tier with no card; see [pricing](https://kosa8.com/pricing/).
+metadata:
+  categories: Developer Tools, Cloud Infrastructure
+icon: https://kosa8.com/assets/mark.svg
+repoURL: https://docs.kosa8.com/guides/cloud-mcp/
+runtime: remote
+remoteConfig:
+  fixedURL: https://api.kosa8.com/mcp
+toolPreview:
+  - name: sandbox_create
+    description: Start a new kosa8 Cloud sandbox and return it (id, state, template, region)
+    params:
+      template: Template to start from (see templates_list) (optional)
+      size: Size such as 2x4 or 4x8 (vCPU x GiB) (optional)
+      ttl_s: Seconds until the sandbox is deleted (optional)
+      repo: A connected GitHub repository to clone into /workspace (optional)
+  - name: sandbox_exec
+    description: Run a command in a sandbox and return its exit code, stdout and stderr
+    params:
+      sandbox_id: ID of the sandbox
+      command: Shell command, run with sh -c (or argv)
+      background: Run in the background and poll sandbox_exec_status (optional)
+  - name: run
+    description: One call that runs a command or code in a fresh sandbox, returns the output and removes the sandbox
+    params:
+      command: Shell command to run (or code and language)
+  - name: file_read
+    description: Read one file from a sandbox
+    params:
+      sandbox_id: ID of the sandbox
+      path: Path of the file
+  - name: file_write
+    description: Create or replace one file in a sandbox
+    params:
+      sandbox_id: ID of the sandbox
+      path: Path of the file
+      content: Text to write
+  - name: preview_create
+    description: Give a port in the sandbox its own https URL
+    params:
+      sandbox_id: ID of the sandbox
+      port: Port the sandbox serves on
+  - name: snapshot_create
+    description: Save a sandbox (memory, processes and disk) as a snapshot new sandboxes can start from
+    params:
+      sandbox_id: ID of the sandbox
+  - name: sandbox_delete
+    description: Delete a sandbox and everything in it
+    params:
+      sandbox_id: ID of the sandbox
