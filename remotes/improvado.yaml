@@ -1,0 +1,22 @@
+name: Improvado MCP
+entryKey: obot-improvado
+serverUserType: singleUser
+shortDescription: Query connected advertising, web analytics, and CRM data
+description: |
+  Query advertising, web analytics, and CRM data connected to an Improvado workspace. See the [Improvado MCP setup guide](https://improvado.io/docs-section-topic/improvado-mcp).
+
+  ## Features
+  - Ask about marketing performance across connected data sources
+  - Compare metrics such as spend, conversions, and return on ad spend by channel
+  - Review available data connections in your workspace
+
+  ## What you'll need to connect
+
+  Each user signs in with an Improvado account via OAuth. The listed endpoint is for accounts created at ai.improvado.io. Existing customers should follow the setup guide to use report.improvado.io or their organization's Improvado domain.
+
+metadata:
+  categories: Marketing, Data & Analytics, SaaS & API Integrations
+repoURL: https://improvado.io/docs-section-topic/improvado-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/
