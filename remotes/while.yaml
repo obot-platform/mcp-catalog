@@ -1,11 +1,12 @@
 name: while.sh
 entryKey: obot-while
 serverUserType: singleUser
-shortDescription: Deploy and share AI-built tools, for your team, a client or everyone
+shortDescription: "The platform that puts everyone's AI to work: access to your software, app hosting, your rules."
 description: |
-  Deploy the tools you build with your AI agent on while.sh, and choose who to share them with: your team, a client or a supplier with a link and a password, or everyone. Each tool has its PostgreSQL database backed up every day, storage and scheduled jobs, hosted in France, and the agent reads its logs, metrics and errors. See the official [while.sh guide to connecting an agent](https://while.sh/en/docs/get-started/connect-your-agent/) for setup and the list of MCP tools.
+  while is the platform that puts everyone's AI, ChatGPT, Claude, Copilot or Mistral, to work for the whole company. Over MCP, your agent reads the company's software with each person's permissions, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules. Built and hosted in France by Nextmap. See the official [while.sh guide to connecting an agent](https://while.sh/en/docs/get-started/connect-your-agent/) for setup and the list of MCP tools.
 
   ## Features
+  - Read the company's data sources with each person's permissions, and ask for access to a table or a field
   - Deploy web services and workers from code, a Git repository or an image, and roll back to a previous version
   - Add PostgreSQL databases, caches, S3 buckets, scheduled jobs, preview environments and private access
   - Read logs, metrics, traces and errors, and query a database in read-only SQL
@@ -17,7 +18,7 @@ description: |
   - **Nothing to start**: without an account, the agent can deploy a tool to try it
   - **while.sh Account**, for the MCP tools that need one: each user signs in through OAuth and acts with the permissions they consent to
 
-  A person approves in while.sh before a tool goes public, data is restored or rights are granted, and the agent never sees the credentials for your other software.
+  A person approves in while.sh before a tool goes public, data is restored or access is granted, and the agent never sees the credentials for your other software.
 
 metadata:
   categories: Developer Tools, Cloud Infrastructure, DevOps
