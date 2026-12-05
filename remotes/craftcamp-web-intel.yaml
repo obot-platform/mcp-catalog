@@ -1,0 +1,28 @@
+name: CraftCamp Web Intelligence
+entryKey: obot-craftcamp-web-intel
+shortDescription: Extract live web intelligence across ATS job boards, B2B domains, Shopify stores, llms.txt SEO, app stores, news/RSS, prediction markets, SEC EDGAR, Substack/podcasts, and browser extensions
+description: |
+  Extract structured web intelligence across 10 specialized data sources through one Apify MCP endpoint (published by CraftCamp1 under Apify account `salmon_chaparral`). See the [CraftCamp Web Intelligence MCP documentation](https://craftcamp1.github.io/apify-mcp-servers/) for full tool schemas and setup details.
+
+  ## Features
+  - **Career Site ATS Jobs Scraper**: Scrape live jobs from Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee & Teamtailor ($1.50/1K jobs)
+  - **Domain Enricher & Contact Scraper**: Extract B2B emails, phones, socials, DNS MX/SPF/DMARC deliverability hygiene & 70+ tech stack signals ($2.50/1K domains)
+  - **Shopify Store Scraper**: Extract B2B leads, store emails, product catalogs, prices & detect 130+ installed Shopify apps ($0.50/1K products)
+  - **llms.txt & AI Crawler Checker**: Audit GPTBot/ClaudeBot robots.txt rules, llms.txt, XML sitemaps, meta tags & JSON-LD for SEO/GEO/AEO ($4/1K pages)
+  - **App Store & Google Play Scraper**: Extract iOS/Android app metadata, ASO keyword rankings, top charts & user reviews ($0.20/1K reviews)
+  - **Google News & RSS Feed Scraper**: Search Google News & Hacker News, aggregate RSS/Atom/JSON feeds & extract clean Markdown articles ($0.50/1K items)
+  - **Polymarket & Kalshi Prediction Market Scraper**: Fetch live YES/NO odds, L2 orderbooks, volume & cross-venue arbitrage spreads ($1/1K markets)
+  - **SEC EDGAR Filings Scraper**: Query 10-K/10-Q/8-K filings, normalized XBRL financials, Form 4 insider trades & Form D funding leads ($2/1K filings)
+  - **Substack Scraper & Apple Podcasts**: Extract Substack newsletters, full Markdown posts, Apple Podcasts charts, reviews & host emails ($0.80/1K posts)
+  - **Chrome Extension Scraper**: Extract Chrome Web Store, Firefox AMO, VS Code Marketplace & WordPress.org installs, ratings & reviews ($0.30/1K reviews)
+
+  ## What you'll need to connect
+
+  Sign in with your Apify account via OAuth 2.1 when prompted (no API key required; $0 Actor start fee, pay per result only, works with Apify's free $5/mo credit).
+metadata:
+  categories: Data & Analytics, Research, SaaS & API Integrations
+icon: https://avatars.githubusercontent.com/u/93895629?s=200&v=4
+repoURL: https://github.com/CraftCamp1/apify-mcp-servers
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp,salmon_chaparral/domain-contact-tech-enricher,salmon_chaparral/shopify-store-intel,salmon_chaparral/seo-llms-auditor,salmon_chaparral/mobile-app-store-intel,salmon_chaparral/news-rss-article-mcp,salmon_chaparral/prediction-markets-mcp,salmon_chaparral/sec-edgar-filings-mcp,salmon_chaparral/substack-podcast-intel,salmon_chaparral/extension-plugin-intel
