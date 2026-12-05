@@ -1,0 +1,24 @@
+name: Kling AI
+entryKey: obot-kling-ai
+serverUserType: singleUser
+shortDescription: Generate cinematic AI videos, images, and motion-controlled scenes
+description: |
+  Generate text-to-video, image-to-video, character-consistent multi-shot scenes, and high-resolution images through [Kling AI's MCP setup guide](https://kling.ai/app/mcp/guide).
+
+  ## Features
+  - Create videos and images with Kling 3.0 / O1, Kling Image 4.0, Omni-Reference, and Motion Control
+  - Manage reusable character and subject Elements across multi-shot storyboards
+  - Upload reference media, browse motion presets, and check account credits and async task status
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Kling AI (Global) Account**: Each user authenticates through OAuth; media generation consumes Kling AI Global account credits (separate from Kling AI China accounts)
+
+metadata:
+  categories: Design, Marketing, SaaS & API Integrations
+icon: https://kling.ai/favicon.ico
+repoURL: https://kling.ai/app/mcp/guide
+runtime: remote
+remoteConfig:
+  fixedURL: https://kling.ai/mcp/plugin
