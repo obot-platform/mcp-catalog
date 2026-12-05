@@ -1,0 +1,22 @@
+name: Telo Health
+entryKey: obot-telo-health
+serverUserType: singleUser
+shortDescription: Query your synced Apple Health summaries, Telo scores, and workout logs
+description: |
+  Review sleep, heart rate variability, workouts, and Telo readiness scores from Apple Health records synced to the Telo iPhone app. See the [Telo MCP setup and data coverage guide](https://telo.blynkai.app/apple-health-mcp/) for supported data, pairing, and revocation.
+
+  ## Features
+  - Compare daily sleep, HRV, resting heart rate, and exercise totals
+  - Look up Telo readiness, recovery, sleep, and load scores
+  - Find workouts and other Health Log entries
+
+  ## What you'll need to connect
+  - Telo on iPhone and permission to sync the Apple Health data you want to query
+  - A pairing code from Settings → AI Assistant Access for the OAuth authorization
+metadata:
+  categories: Health & Fitness, Data & Analytics
+icon: https://telo.blynkai.app/assets/icon.png
+repoURL: https://telo.blynkai.app/apple-health-mcp/
+runtime: remote
+remoteConfig:
+  fixedURL: https://api.incubator.blynkai.app/v1/health/mcp
