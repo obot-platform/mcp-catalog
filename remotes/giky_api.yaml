@@ -1,0 +1,25 @@
+name: Giky API
+entryKey: obot-giky-api
+serverUserType: singleUser
+shortDescription: Compare image and video model options, inspect quotes, and track existing media tasks
+description: |
+  Compare image and video model configurations, collect a quote for a creative brief, and inspect existing media task status with the [Giky API MCP setup guide](https://gikyapi.com/docs/mcp/).
+
+  ## Features
+  - Search image and video models with `list_models`
+  - Inspect operation inputs, supported values, and published rates with `get_model`
+  - Use an authorized account to check existing asynchronous task status with `get_task`
+
+  ## What you'll need to connect
+  - **Public catalog:** The model discovery tools are documented as public.
+  - **Giky API account:** If you need account or task access, connect your own account using the authorization described in the setup guide.
+  - **Usage:** Submitting a media generation request consumes prepaid credits. Review the inputs and charge before submitting a new task.
+
+  Product website: https://gikyapi.com/
+metadata:
+  categories: Design, Marketing, SaaS & API Integrations
+icon: https://gikyapi.com/icon.svg
+repoURL: https://gikyapi.com/docs/mcp/
+runtime: remote
+remoteConfig:
+  fixedURL: https://gikyapi.com/mcp
