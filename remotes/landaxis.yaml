@@ -1,0 +1,25 @@
+name: LandAxis
+entryKey: obot-landaxis
+serverUserType: singleUser
+shortDescription: Look up zoning, buildable area and price per m² for urban lots in Curitiba, Brazil
+description: |
+  Look up any urban lot in Curitiba, Brazil by address or tax ID (indicação fiscal) and get its zoning parameters, buildable area, neighbors and market price per m². See the official [LandAxis AI connector guide](https://www.land-axis.com/conector-ia) for setup and usage information.
+
+  ## Features
+  - Look up a lot by address or tax ID (indicação fiscal) with its zone and zoning parameters
+  - Read floor area ratio (coeficiente de aproveitamento), height limit and lot coverage (taxa de ocupação)
+  - Simulate the outorga onerosa (purchase of extra building rights) for a lot
+  - Find neighboring lots, list the lots on a street and compare lots side by side
+  - Get the average price per m² in the area
+
+  ## What you'll need to connect
+
+  Public lot data works without an account. Signing in with a LandAxis account through OAuth unlocks account tools such as saved projects and favorites. Coverage is limited to Curitiba.
+
+metadata:
+  categories: Real Estate, Data & Analytics, Maps
+icon: https://www.land-axis.com/favicon.png
+repoURL: https://www.land-axis.com/conector-ia
+runtime: remote
+remoteConfig:
+  fixedURL: https://www.land-axis.com/mcp
