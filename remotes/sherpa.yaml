@@ -1,0 +1,25 @@
+name: Sherpa
+entryKey: obot-sherpa
+serverUserType: singleUser
+shortDescription: Host, build, edit, and improve marketing websites from chat
+description: |
+  Sherpa makes marketing websites agents can run. Host your site, build and edit pages, manage CMS content, fix SEO and page speed, run A/B tests, and see how people and AI agents use your site, all from chat. See [Sherpa's MCP documentation](https://www.withsherpa.ai/docs/connect-other-agents) for setup instructions.
+
+  ## Features
+  - Build and edit pages, and review changes in a preview before publishing
+  - Manage CMS collections and entries
+  - Fix SEO and page speed issues across the site
+  - Run A/B tests and read analytics on people and AI agents visiting the site
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Sherpa Account**: Each user authenticates individually through OAuth
+
+metadata:
+  categories: Marketing, Design, Data & Analytics
+icon: https://www.withsherpa.ai/brand/sherpa-logo-square.png
+repoURL: https://www.withsherpa.ai/docs/connect-other-agents
+runtime: remote
+remoteConfig:
+  fixedURL: https://www.withsherpa.ai/mcp
