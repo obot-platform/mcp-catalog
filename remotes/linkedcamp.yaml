@@ -1,0 +1,25 @@
+name: LinkedCamp
+entryKey: obot-linkedcamp
+serverUserType: singleUser
+shortDescription: Build LinkedIn and email outreach campaigns, triage replies, and pull reports
+description: |
+  Build LinkedIn and email outreach campaigns, triage the unified inbox, manage leads, and pull reports from an AI workflow. See the official [LinkedCamp MCP documentation](https://docs.linkedcamp.com/mcp/overview) for setup and OAuth or API key connection details.
+
+  ## Features
+  - Build and launch LinkedIn and email outreach campaigns and sequences
+  - Manage leads and work the unified inbox
+  - Pull campaign analytics and client reports
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **LinkedCamp account** on a plan with API access (Pro or Agency) and the Integrations permission
+  - Sign in with OAuth 2.1 and PKCE, or use an API key in the `X-Api-Key` or `Authorization: Bearer` header
+
+metadata:
+  categories: Sales, Marketing, CRM
+icon: https://www.linkedcamp.com/mcp-icon-512.png
+repoURL: https://docs.linkedcamp.com/mcp/overview
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.linkedcamp.com/mcp
