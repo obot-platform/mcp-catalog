@@ -1,0 +1,26 @@
+name: Mint
+entryKey: obot-mint
+serverUserType: singleUser
+shortDescription: Generate, inspect, revise, and download 3D models, materials, and asset packs
+description: |
+  Generate, inspect, revise, and download static 3D models (GLB), PBR materials, and coordinated asset packs from text prompts or reference images. See the official [Mint MCP documentation](https://mcp.mint.gg/docs) and [setup guide](https://mcp.mint.gg/) for authentication, available tools, and client configuration.
+
+  ## Features
+  - Generate static 3D models from text prompts or reference images and download GLB files
+  - Revise existing 3D models, optimize meshes, and create PBR materials or asset packs
+  - Browse public Explore assets and manage user projects and generated artifacts
+  - Poll asynchronous generation jobs and inspect account Credits balance
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Mint Account**: Tool discovery is public; account operations authenticate through Mint OAuth (`mint:read`, `mint:projects:write`, `mint:generate:start`, `mint:generate:approve`)
+  - **Mint Credits**: Read-only tools do not spend Credits; generation and revision jobs require Mint Credits
+
+metadata:
+  categories: Design, Media & 3D, Developer Tools
+icon: https://mint.gg/favicon.ico
+repoURL: https://mcp.mint.gg/
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.mint.gg/mcp
