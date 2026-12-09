@@ -1,0 +1,25 @@
+name: Supercedric
+entryKey: obot-supercedric
+serverUserType: singleUser
+shortDescription: Read how your live product demos are used, each session word for word, and send requests to the Cedric team
+description: |
+  Cedric is an AI agent that demos, onboards and trains on any software: he uses a real product live on screen and explains each step by voice. This server lets an assistant read what happened in those demos. See the [README](https://github.com/Supercedric-AI/supercedric-mcp) for client setup and the tool reference.
+
+  ## Features
+  - See your organisation's demos and how often each one is used
+  - Read each session word for word, and see where visitors went
+  - List the people who used a demo
+  - Send a request to the Cedric team, or ask for a demo of your own product
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Supercedric account**: each user signs in through the browser (OAuth 2.1); anyone can create one at https://supercedric.com/dashboard with Google or a code by email
+
+metadata:
+  categories: Business, Productivity, SaaS & API Integrations
+icon: "https://raw.githubusercontent.com/Supercedric-AI/supercedric-mcp/main/assets/supercedric-logo.png"
+repoURL: https://github.com/Supercedric-AI/supercedric-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://supercedric.com/mcp/dashboard
