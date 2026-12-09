@@ -1,0 +1,27 @@
+name: Taskade
+entryKey: obot-taskade
+serverUserType: singleUser
+shortDescription: Manage Taskade projects, tasks, AI agents, automations, and apps
+description: |
+  Read and update Taskade projects and tasks, work with AI agents, run automations, and edit Taskade Genesis apps. See the official [Taskade MCP server guide](https://www.taskade.com/mcp) for setup instructions and current capabilities.
+
+  ## Features
+  - List workspaces, folders, and projects, and read project content
+  - Create, update, complete, move, and assign tasks, and set notes, dates, and custom field values
+  - Create and update AI agents, add projects to agent knowledge, and prompt an agent
+  - List automations and their runs, turn an automation on or off, and run an automation
+  - List your apps, edit app files, and review who can access each app
+
+  ## What you'll need to connect
+
+  **Required:**
+  - A Taskade account. Every plan, Free included, has MCP access, with a daily number of MCP calls for each plan.
+
+  Sign in through Taskade's OAuth flow. This connector can modify and delete workspace data. Prompting an agent uses Taskade AI credits.
+metadata:
+  categories: Productivity, Project Management
+icon: https://www.taskade.com/images/taskade-icon-512.png
+repoURL: https://www.taskade.com/mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://www.taskade.com/mcp
