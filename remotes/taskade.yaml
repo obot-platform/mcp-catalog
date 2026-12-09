@@ -15,7 +15,7 @@ description: |
   ## What you'll need to connect
 
   **Required:**
-  - A Taskade account on a paid plan. Workspaces on the Free plan have no MCP access.
+  - A Taskade account. Every plan, Free included, has MCP access, with a daily number of MCP calls for each plan.
 
   Sign in through Taskade's OAuth flow. This connector can modify and delete workspace data. Prompting an agent uses Taskade AI credits.
 metadata:
