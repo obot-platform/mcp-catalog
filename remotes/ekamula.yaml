@@ -1,0 +1,28 @@
+name: Ekamula
+entryKey: obot-ekamula
+serverUserType: singleUser
+shortDescription: Long-term memory for your AI that saves what matters as you work and recalls it in later chats
+description: |
+  Ekamula is one long-term memory for you and your organization. AI saves what matters as you work and recalls it in later chats, so you stop explaining the same thing twice. See the official [Ekamula MCP server documentation](https://github.com/walkover-mcp/ekamula#readme) for setup, authentication, available tools, and usage guidance.
+
+  ## Features
+  - Personal memory for your preferences, decisions and rules, visible only to you
+  - Organization memory filed by product, team and project, so everyone's AI works from the same notes
+  - Per-note access (everyone on it, admins only, or only you), checked on every request
+  - New decisions replace old ones; say "forget this" to remove a note
+  - Request more access from your AI and have an admin approve it
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Ekamula Account**: Sign in through the OAuth flow; the server returns 401 until you sign in.
+
+  **Write access:** With sign-in, this connector can save, update and delete memories (remember, forget) and call Ekamula APIs, depending on the permissions of the connected account. Passwords, keys, tokens and card numbers are never saved.
+
+metadata:
+  categories: AI Memory, Productivity
+icon: https://storage.googleapis.com/stuff.thingsofbrand.com/ekamula.com/images/img5_ekamula.svg
+repoURL: https://github.com/walkover-mcp/ekamula
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.ekamula.com/mcp
