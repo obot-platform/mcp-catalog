@@ -1,0 +1,21 @@
+name: Lead Scorer
+entryKey: obot-lead-scorer
+serverUserType: singleUser
+shortDescription: Monitor social conversations, schedule LinkedIn content, and track sales opportunities
+description: |
+  Review posts and comments from LinkedIn, X, and Reddit in your Lead Scorer workspace. Draft replies or turn a discussion into a LinkedIn post, then track any sales opportunity that follows. See the [Lead Scorer MCP documentation](https://lead-scorer.com/docs/mcp) for setup and authentication.
+
+  ## Features
+  - Monitor relevant posts and review their comment threads.
+  - Prepare replies and content, then schedule approved LinkedIn posts for publication.
+  - Qualify prospects against product criteria and follow opportunities through meetings and closing.
+
+  ## What you'll need to connect
+  Sign in to your Lead Scorer account and approve the requested permissions. Publishing requires a connected LinkedIn account. Some enrichment actions consume workspace credits.
+metadata:
+  categories: CRM, Sales, Marketing
+icon: https://lead-scorer.com/favicon.svg
+repoURL: https://lead-scorer.com/docs/mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.lead-scorer.com/mcp
