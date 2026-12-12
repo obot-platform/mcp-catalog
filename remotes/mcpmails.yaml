@@ -1,0 +1,27 @@
+name: MCPMails
+entryKey: obot-mcpmails
+serverUserType: singleUser
+shortDescription: Send real physical USPS mail (postcards, letters, Certified Mail, EDDM) and manage custom-domain agent email fleets
+description: |
+  Send real physical USPS mail and manage bare-metal custom-domain email fleets from any MCP client via MCPMails. See the official [MCPMails documentation](https://mcpmails.com/docs) for setup, authentication, and full tool documentation.
+
+  ## Features
+  - **Physical USPS Mail**: Design, proof, and send 4x6 and 6x9 full-bleed photo postcards (from $1.49), First-Class letters (from $1.87), USPS Certified Mail with Electronic Return Receipt ($12.99), MICR checks, and bulk CSV campaigns
+  - **Every Door Direct Mail (EDDM)**: Look up USPS carrier routes by ZIP code and launch neighborhood saturation drops
+  - **Autonomous Settlement**: Pay per mailpiece with Stripe Checkout or HTTP x402 Base Mainnet USDC (`https://mcpmails.com/api/physical/x402/pay`)
+  - **QR Direct Mail Attribution**: Generate tracked QR landing pages and monitor real-time physical mail scan events
+  - **Bare-Metal Agent Email Fleets**: Provision custom domains, mailboxes, DNS verification, and warmup monitoring
+
+  ## What you'll need to connect
+
+  **Zero-Auth Read-Only & Vouchers:** Quotes, USPS carrier route lookups, and $5 agent voucher dispatch work without authentication.
+
+  **Full Workspace Operations:** Pass a Bearer API key (`Authorization: Bearer YOUR_AGENT_KEY`) or generate a free 1-click 24h sandbox key at https://mcpmails.com/docs#mcp-sandbox.
+
+metadata:
+  categories: Communication, Productivity
+icon: https://www.google.com/s2/favicons?domain=mcpmails.com&sz=64
+repoURL: https://github.com/FlicLabs/mcpmails-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcpmails.com/mcp
