@@ -1,0 +1,156 @@
+name: Rush
+entryKey: obot-rush
+serverUserType: singleUser
+shortDescription: Hand tasks to agents you define and get back pull requests, reports and files
+description: |
+  Hand a task to an agent you define on Rush and get back a pull request with checks, a report, files or an answer, with the record and cost of every run. See the [Rush MCP server documentation](https://getrush.ai/docs/concepts/mcp-server/) for setup and the full tool list.
+
+  ## Features
+  - Start a task on Claude Code, Codex or OpenCode, optionally on a GitHub repository, branch or pull request
+  - Wait on one or many runs, then read the answer, the files changed with their diff, and the files produced
+  - Send follow-ups to a running task, or stop it
+  - Save reusable agents with standing instructions, model, skills and connections, and start runs from them by name
+  - Organize work into Projects that carry a repository and standing instructions
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Rush account**: Sign in at [getrush.ai](https://getrush.ai); authentication is handled through OAuth, with no API key
+
+  **Optional:**
+  - **Rush GitHub App**: Installed on a repository for tasks that work on its code
+metadata:
+  categories: Developer Tools, DevOps, Productivity
+icon: https://getrush.ai/brand/phoenix-logo.png
+repoURL: https://getrush.ai/docs/concepts/mcp-server/
+runtime: remote
+remoteConfig:
+  fixedURL: https://api.phoenix.so/mcp
+toolPreview:
+- name: create_session
+  description: Start an agent working on a task in its own cloud sandbox
+  params:
+    task: What the agent should do, in plain language
+    agent: claude, codex or opencode, or a saved agent's name or id (list_agents) (optional)
+    model: A model id list_models shows for that harness (optional)
+    effort: A reasoning effort the model takes (list_models) (optional)
+    fallback_model: Another model id list_models shows for that harness, used if the asked model hits its own usage limit on every connected account (optional)
+    size: 'The machine: small, medium or large (optional)'
+    project: A Project name or id (list_projects) (optional)
+    repo: A GitHub repository, branch (/tree/<branch>) or pull request URL to work on (list_repositories) (optional)
+    connections: Names or ids of connections the agent may use, such as notion or slack (list_connections) (optional)
+    files: Public https URLs of files the agent starts with, at /workspace/.rush/attachments/ (optional)
+    continue_from: A finished session id whose final answer is placed at the top of this task (optional)
+    request_id: A UUID you make once per session you mean to start (optional)
+- name: wait_for_sessions
+  description: Wait up to 50 seconds for one or more sessions to finish every message sent to them, including follow-ups still waiting in line, then report each one's status, harness, model, recap and files, and the answer of the turn that ended last (or the code a follow-up failed with)
+  params:
+    session_ids: Session ids to wait on
+    until: Return when any one settles, or when all have (optional)
+    timeout_seconds: At most 50 (optional)
+- name: get_session
+  description: Read a session without waiting
+  params:
+    session_id: A session id (execution_id) from create_session or list_sessions
+- name: send_session_message
+  description: Send a follow-up to a session
+  params:
+    session_id: A session id (execution_id) from create_session or list_sessions
+    message: message
+- name: cancel_session
+  description: Stop a running session and release its sandbox
+  params:
+    session_id: A session id (execution_id) from create_session or list_sessions
+- name: list_sessions
+  description: List this org's recent sessions, newest first
+  params:
+    status: Only sessions in this status, such as running or completed (optional)
+    agent: Only sessions of this saved agent (name or id) (optional)
+    limit: limit (optional)
+- name: list_session_events
+  description: Read what the agent did
+  params:
+    session_id: A session id (execution_id) from create_session or list_sessions
+    last: How many events, counting back from the end (optional)
+    offset: Skip this many events from the end first (optional)
+    type: type (optional)
+    max_chars: max_chars (optional)
+- name: get_session_changes
+  description: List the files a session changed in its repository, with lines added and removed
+  params:
+    session_id: A session id (execution_id) from create_session or list_sessions
+    include_diff: include_diff (optional)
+- name: get_session_artifact
+  description: Read a file a session produced, by the name get_session lists
+  params:
+    session_id: A session id (execution_id) from create_session or list_sessions
+    name: name
+- name: list_agents
+  description: List saved agents
+  params:
+    query: Match against name and description (optional)
+    community: List Community agents instead of this org's own (optional)
+    template: A template's name or id (optional)
+    cursor: The previous answer's `next_cursor`, to read the next page with the same other inputs (optional)
+- name: get_agent
+  description: Read one saved agent in full
+  params:
+    agent: The agent's name or id
+- name: create_agent
+  description: Save a reusable agent
+  params:
+    template: A Community agent's id to add (optional)
+    name: name (optional)
+    harness: harness (optional)
+    description: description (optional)
+    instructions: Standing instructions every session of this agent starts with (optional)
+    model: A model id list_models shows for the harness (optional)
+    effort: effort (optional)
+    fallback_model: A model id list_models shows for the harness, used when the asked model hits its own usage limit (optional)
+    size: 'The machine: small, medium or large (optional)'
+    connections: Connection names or ids (list_connections) every session of this agent gets (optional)
+    skills: Skill sources, such as a GitHub folder URL (optional)
+- name: update_agent
+  description: Change a saved agent's instructions, model, effort, skills or connections
+  params:
+    agent: The agent's name or id
+    name: name (optional)
+    description: description (optional)
+    instructions: Standing instructions every session of this agent starts with (optional)
+    model: A model id list_models shows for the harness (optional)
+    effort: effort (optional)
+    fallback_model: A model id list_models shows for the harness, used when the asked model hits its own usage limit (optional)
+    size: 'The machine: small, medium or large (optional)'
+    connections: Connection names or ids (list_connections) every session of this agent gets (optional)
+    skills: Skill sources, such as a GitHub folder URL (optional)
+- name: create_project
+  description: Create a Project in this org
+  params:
+    name: The Project's name
+    template: A Project template's id (optional)
+    installation_id: With repo_owner and repo_name (optional)
+    repo_owner: repo_owner (optional)
+    repo_name: repo_name (optional)
+- name: list_projects
+  description: List this org's Projects
+- name: get_project
+  description: Read one Project
+  params:
+    project: The Project's name or id
+- name: list_models
+  description: List the harnesses a session can run and, for each, the model ids it takes with their effort levels
+  params:
+    harness: harness (optional)
+- name: list_connections
+  description: List the connections a session can be given, such as Notion, Slack, Linear or an MCP server, with their status
+  params:
+    agent: An agent made from a template, by id or name (optional)
+- name: connect_account
+  description: Start signing in to an app (gmail, outlook, notion, …) or an MCP server so sessions can use it, when a session was refused CONNECTION_NOT_READY or list_connections does not show it
+  params:
+    type: app for a built-in app such as gmail or linear
+    name: The app's name, such as gmail, or the MCP server's name, such as notion
+    url: The MCP server's address, for type mcp on your own account (optional)
+    agent: An agent made from a template, by id or name (optional)
+- name: list_repositories
+  description: List the GitHub repositories the Rush GitHub App can reach for the signed-in person or the API key's owner
