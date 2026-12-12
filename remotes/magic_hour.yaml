@@ -15,7 +15,7 @@ description: |
   ## What you'll need to connect
 
   **Required:**
-  - **Magic Hour API key**: The OAuth authorization page asks you to enter an active Magic Hour API key
+  - **Magic Hour account**: Sign in on Magic Hour's OAuth page and approve access
   - **Magic Hour credits**: Generation and editing tools consume credits according to current pricing
 
 metadata:
