@@ -1,0 +1,23 @@
+name: Tellscreen
+entryKey: obot-tellscreen
+serverUserType: singleUser
+shortDescription: Turn screen recordings, Loom videos, and bug repros into numbered change lists with transcripts and frame screenshots
+description: |
+  Turn screen recordings (`.mov`, `.mp4`, `.webm`), Loom links, and UI bug repros into actionable numbered change lists with exact spoken words, on-screen locations, and timestamped screenshots directly over Streamable HTTP MCP. See [Tellscreen](https://tellscreen.com) and the [GitHub repository](https://github.com/FlicLabs/tellscreen-mcp) for full setup details.
+
+  ## Features
+  - **Video-to-Change-List**: Convert screen recordings or public `tellscreen.com/v/` links into structured, numbered engineering tasks
+  - **Timestamped Visual Evidence**: Extracts exact words spoken, UI region references, and frame screenshots for every moment
+  - **Record & Retrieve**: Trigger screen recording flows (`record_screen`), convert local or hosted videos, and fetch structured change lists (`get_change_list`)
+
+  ## What you'll need to connect
+
+  Connect directly via Streamable HTTP at `https://tellscreen.com/mcp`. No manual local setup required.
+
+metadata:
+  categories: Developer Tools, Productivity
+icon: https://raw.githubusercontent.com/FlicLabs/tellscreen-mcp/main/assets/icon.png
+repoURL: https://github.com/FlicLabs/tellscreen-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://tellscreen.com/mcp
