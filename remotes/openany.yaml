@@ -1,0 +1,34 @@
+name: OpenAny
+entryKey: obot-openany
+serverUserType: singleUser
+shortDescription: One key for models, data APIs, and tools, pay per use
+description: |
+  OpenAny is the B2A (Business-to-Agent) Gateway that connects AI agents to models, data APIs, and tools—with one key and one shared balance. Connect via MCP or REST. Pay per use, no subscriptions. See the [OpenAny site](https://openany.si) for setup and available tools.
+
+  ## Features
+  - SEO and keyword research
+  - Social media research, including Xiaohongshu, Douyin, and X/Twitter
+  - Email finder and B2B lead lookup
+  - Token prices, company data, and image and video generation
+
+  ## What you'll need to connect
+
+  **Required:**
+  - An OpenAny API key, billed pay per use with no subscriptions
+
+  The connector sends the key as a bearer token.
+
+metadata:
+  categories: Data Analytics, Social Media, Web Search
+icon: https://openany.si/apple-touch-icon.png
+repoURL: https://github.com/siopenany/openany-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.openany.si/
+  headers:
+  - name: OpenAny API Key
+    description: API key for OpenAny
+    key: Authorization
+    required: true
+    sensitive: true
+    prefix: "Bearer "
