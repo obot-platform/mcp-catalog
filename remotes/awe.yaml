@@ -1,0 +1,27 @@
+name: awe
+entryKey: awe
+serverUserType: singleUser
+shortDescription: Personal assistant with memory, calendar, mail, files, and browser errands
+description: |
+  Connect to your personal [awe](https://awe.run/mcp/) assistant through its hosted MCP server.
+
+  ## Features
+  - **Memory**: search and update personal memory
+  - **Calendar & reminders**: check schedule and manage reminders
+  - **Mail**: read and draft or send mail with confirmation gates
+  - **Files**: work with files on your computer
+  - **Browser**: run browser errands against sites you use
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **awe account**: Each user authenticates through OAuth
+
+metadata:
+  categories: Productivity, Knowledge & Memory, Browser Automation
+icon: https://awe.run/favicon.ico
+repoURL: https://github.com/awehq/awe-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.awe.run/mcp
+  staticOAuthRequired: true
