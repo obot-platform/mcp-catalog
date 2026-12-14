@@ -1,0 +1,21 @@
+name: Norman Finance
+entryKey: obot-norman-finance
+serverUserType: singleUser
+shortDescription: Match expenses to receipts and review German and Polish bookkeeping in Norman
+description: |
+  Find payments with missing invoices, check the document archive and review outstanding sales invoices in a selected company. See the [Norman MCP setup guide](https://norman.finance/de/en/mcp?utm_source=obot&utm_medium=referral&utm_campaign=mcp_setup).
+
+  ## Features
+  - Compare transactions with saved purchase invoices before asking a supplier for a copy.
+  - Review German VAT figures or inspect a Polish JPK register.
+  - Draft a sales invoice using an existing client and product catalog.
+
+  ## Connection
+  Each user signs in to Norman through OAuth. Select the company before reviewing its records. The server supports changes as well as read-only queries. Check the company, amounts and recipients before approving a write or sending a document.
+metadata:
+  categories: Finance, Business
+icon: https://raw.githubusercontent.com/norman-finance/norman-mcp-server/1067cd8b88d752f970cd1aef4d6460fe41ca5fdf/assets/logo.svg
+repoURL: https://norman.finance/de/en/mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.norman.finance/mcp
