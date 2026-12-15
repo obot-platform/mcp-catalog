@@ -1,9 +1,9 @@
-name: Rielx
-entryKey: obot-rielx
+name: Propilot
+entryKey: obot-propilot
 serverUserType: singleUser
 shortDescription: Query verified public data across Chile and 6 LatAm countries
 description: |
-  Query verified public datasets for Chile and 6 Latin American countries (CL, MX, CO, BR, PE, AR) through Rielx's Streamable HTTP MCP server. Every figure returns its primary official publisher, cutoff date, units, and raw export links. See the official [Rielx Developers documentation](https://rielx.ai/devs) for setup, discovery endpoints, and query examples.
+  Query verified public datasets for Chile and 6 Latin American countries (CL, MX, CO, BR, PE, AR) through Propilot's Streamable HTTP MCP server. Every figure returns its primary official publisher, cutoff date, units, and raw export links. See the official [Propilot Developers documentation](https://propilot.ai/devs) for setup, discovery endpoints, and query examples.
 
   ## Features
   - **Companies & Procurement**: Search 3.4M Chilean companies (SII/RES), 2-hop corporate ownership graphs from Diario Oficial, labor/insolvency compliance stamps, and ChileCompra public procurement benchmarks.
@@ -22,8 +22,8 @@ description: |
 
 metadata:
   categories: Data & Analytics, Finance, Government
-icon: https://rielx.ai/favicon.svg
-repoURL: https://github.com/rielx-ai/chile-open-data-mcp
+icon: https://propilot.ai/favicon.svg
+repoURL: https://github.com/propilot-ai/chile-open-data-mcp
 runtime: remote
 remoteConfig:
-  fixedURL: https://rielx.ai/mcp
+  fixedURL: https://propilot.ai/mcp
