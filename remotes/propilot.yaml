@@ -1,0 +1,29 @@
+name: Propilot
+entryKey: obot-propilot
+serverUserType: singleUser
+shortDescription: Query verified public data across Chile and 6 LatAm countries
+description: |
+  Query verified public datasets for Chile and 6 Latin American countries (CL, MX, CO, BR, PE, AR) through Propilot's Streamable HTTP MCP server. Every figure returns its primary official publisher, cutoff date, units, and raw export links. See the official [Propilot Developers documentation](https://propilot.ai/devs) for setup, discovery endpoints, and query examples.
+
+  ## Features
+  - **Companies & Procurement**: Search 3.4M Chilean companies (SII/RES), 2-hop corporate ownership graphs from Diario Oficial, labor/insolvency compliance stamps, and ChileCompra public procurement benchmarks.
+  - **Financial & Insurance Comparators (Chile)**: Compare credit cards, UF mortgages, consumer loans, term deposits, and open insurance (SOAP, auto, travel) from CMF, SERNAC, and BCCh public schedules.
+  - **Household & Market Data**: Live CNE fuel prices by commune, MINEDUC MiFuturo career wages and employability, Fonasa PAD healthcare copays across 7,446 provider agreements, ODEPA food prices, and SIMCE school metrics.
+  - **LatAm Macro & Cross-Country**: Compare 6-country macro series (CL, MX, CO, BR, PE, AR) plus Mexico DENUE/SAT 69-B, Colombia SECOP II, Peru BCRP, and Brazil CNPJ lookups.
+  - **Compact 5 Meta-Tool Surface**: Fixed 5 meta-tools (`catalog_search`, `catalog_describe`, `execute`, `wallet_status`, `job_status`) in 445 tokens.
+
+  ## What you'll need to connect
+
+  **No account required for public reads:**
+  - Anonymous read access includes up to 1,000 requests/day (`max_credits: 0`) with zero API key setup.
+  - Optional OAuth 2.1 sign-in raises the free quota to 5,000 requests/day (50,000/month).
+
+  **Read only for public datasets:** Dataset queries (`max_credits: 0`) are strictly read-only and do not modify external systems.
+
+metadata:
+  categories: Data & Analytics, Finance, Government
+icon: https://propilot.ai/favicon.svg
+repoURL: https://github.com/propilot-ai/chile-open-data-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://propilot.ai/mcp
