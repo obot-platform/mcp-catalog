@@ -1,0 +1,27 @@
+name: SeoByAgents
+entryKey: obot-seobyagents
+serverUserType: singleUser
+shortDescription: Research keywords, search results, backlinks, and AI visibility with per-call costs
+description: |
+  Research keywords, search results, backlinks, and brand visibility in AI answers with cost previews and account spend limits. See the [SeoByAgents setup and tool documentation](https://seobyagents.com/docs).
+
+  ## Features
+  - Compare keyword and SERP data for content planning
+  - Inspect domain and backlink metrics
+  - Check brand mentions across AI-answer providers
+  - Manage projects and share reports when requested
+  - The general endpoint also exposes paid backlink-purchase actions; obtain approval before spending
+
+  ## What you'll need to connect
+  - A SeoByAgents account, authenticated through OAuth
+  - Account activation and paid research credits or a subscription
+  - Review per-call prices and set spend limits before running paid workflows
+
+  The hosted service is proprietary; the public client and skills are MIT licensed.
+metadata:
+  categories: Marketing, Data & Analytics, SaaS & API Integrations
+icon: https://avatars.githubusercontent.com/SeoByAgents
+repoURL: https://seobyagents.com/docs
+runtime: remote
+remoteConfig:
+  fixedURL: https://seobyagents.com/mcp
