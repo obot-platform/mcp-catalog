@@ -1,0 +1,28 @@
+name: while.sh
+entryKey: obot-while
+serverUserType: singleUser
+shortDescription: "The platform that puts everyone's AI to work: access to your software, app hosting, your rules."
+description: |
+  while is the platform that puts everyone's AI, ChatGPT, Claude, Copilot or Mistral, to work for the whole company. Over MCP, your agent reads the company's software with each person's access, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules. See the official [while.sh guide to connecting an agent](https://while.sh/en/docs/get-started/connect-your-agent/) for setup and the list of MCP tools.
+
+  ## Features
+  - Read the company's data sources with each person's access, and ask for a table or a field they can't read yet
+  - Deploy web services and workers from code, a Git repository or an image, and roll back to a previous version
+  - Add PostgreSQL databases, caches, S3 buckets, scheduled jobs, preview environments and private access
+  - Read logs, metrics, traces and errors, and query a database in read-only SQL
+  - Back up and restore databases, run scheduled jobs on demand, and manage members, roles and API tokens
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **while.sh Account**: each user signs in through OAuth, and the agent has only that person's access
+
+  An admin accepts before an app goes public. Restoring a backup always waits for a person. A person grants access requests in while.sh, and no tool does it. The credentials of the software you connect stay in while.sh. They go with each call to that software, and no tool returns them.
+
+metadata:
+  categories: Developer Tools, Cloud Infrastructure, DevOps
+icon: https://while.sh/icon-light.png
+repoURL: https://while.sh/en/docs/get-started/connect-your-agent/
+runtime: remote
+remoteConfig:
+  fixedURL: https://app.while.sh/mcp
