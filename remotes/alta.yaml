@@ -1,0 +1,30 @@
+name: Alta
+entryKey: obot-alta
+serverUserType: singleUser
+shortDescription: Find prospects, build audiences and outbound campaigns, and manage messages, calls, meetings, and tasks
+description: |
+  Find prospects, build audiences, and create and run outbound sales campaigns in Alta from an AI workflow. See the [Alta MCP documentation](https://support.altahq.com/en/articles/18568831-alta-mcp-use-alta-from-chatgpt-or-codex) for setup and example prompts.
+
+  ## Features
+  - Search for prospects and build, update, and enrich audiences
+  - Draft campaigns with a pitch, a multi-channel workflow, and a sending rep, then launch, pause, or resume them
+  - Read and send email and LinkedIn messages, or create them as drafts
+  - Review calls, meetings, tasks, and each prospect's timeline
+  - Read and update the company knowledge base used to write outreach
+  - Manage tags and communication opt-outs
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Active Alta account**: Sign in through Alta's OAuth flow; no API key is needed
+
+  **Permissions:** Access follows your Alta user permissions. Launching or resuming a campaign and sending a message reach real prospects, and enrichment uses account credits. These tools are marked as write operations.
+
+metadata:
+  categories: Sales, CRM, Productivity
+icon: https://raw.githubusercontent.com/altahq/skills/main/assets/logo-400.png
+repoURL: https://support.altahq.com/en/articles/18568831-alta-mcp-use-alta-from-chatgpt-or-codex
+runtime: remote
+remoteConfig:
+  fixedURL: https://api.altahq.com/mcp
+  localhostCallbackEnabled: true
