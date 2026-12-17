@@ -1,0 +1,37 @@
+name: GiftAnalyzer
+entryKey: obot-giftanalyzer
+serverUserType: singleUser
+shortDescription: Analyze public social profiles and curate real shoppable gifts across eBay, Etsy, Amazon, and books
+description: |
+  Analyze public social profiles, check official 2026 holiday shipping cutoffs, and curate real shoppable gifts across eBay, Etsy, Open Library, and Amazon filtered by budget, exclusions, and delivery deadline. See the [GiftAnalyzer MCP documentation](https://giftanalyzer.com/mcp-server) for available tools, pricing, and client setup.
+
+  ## Features
+  - Check official 2026 holiday postal cutoffs across 8 countries (US, GB, CA, AU, DE, FR, IE, NZ)
+  - Preview up to 10 live shoppable gift listings from eBay, Etsy, Open Library, and Amazon search links without signing in
+  - Analyze public social profiles and notes to extract gift clues, recurring interests, and owned-item exclusions (paid AI tool)
+  - Curate budget-matched, deadline-filtered gift shortlists with clue citations across connected shops (paid AI tool)
+  - Generate three distinct personalized gift card notes in a requested tone and language (paid AI tool)
+
+  ## What you'll need to connect
+
+  **Free tools (no credentials required):**
+  Leave the API key blank to use the 5 free pricing, catalog preview, holiday shipping cutoff, checkout link, and payment verification tools.
+
+  **Optional (for the 3 paid AI tools):**
+  - **GiftAnalyzer API Key**: Provide a Bearer API key (`gfa_live_...`) unlocked via Stripe Checkout passes (starting at $9) or Base Mainnet USDC, or settle per call via HTTP x402 Base Mainnet USDC ($0.15-$0.50/call).
+
+  This connector never places retail orders automatically; checkout and store purchases remain user-confirmed.
+metadata:
+  categories: Shopping, Search, Productivity
+icon: https://giftanalyzer.com/icons/icon-512.png
+repoURL: https://github.com/theguysaccount/giftanalyzer-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://giftanalyzer.com/mcp
+  headers:
+    - name: GiftAnalyzer API Key
+      description: Optional Bearer API key (gfa_live_...) from Stripe Checkout ($9+) or Base Mainnet USDC; leave blank to use the 5 free tools
+      key: Authorization
+      required: false
+      sensitive: true
+      prefix: "Bearer "
