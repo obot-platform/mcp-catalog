@@ -1,0 +1,24 @@
+name: HolyWants Catalog
+entryKey: obot-holywants-catalog
+serverUserType: singleUser
+shortDescription: Browse and search HolyWants curated gift guides, design picks, and verified deals
+description: |
+  Browse and search HolyWants curated gift guides, design picks, and verified deals without signing in. See the [HolyWants Explore catalog](https://holywants.com/explore) and [AI Agent guide](https://holywants.com/agent) for available catalogs and usage details.
+
+  ## Features
+  - List curated HolyWants gift guides, design picks, and verified deal catalogs
+  - Browse items within a curated catalog by topic or style
+  - Search curated products across all published catalogs by keyword
+
+  ## What you'll need to connect
+
+  No account, API key, or other credentials are required.
+
+  **Read only:** This connector browses and searches published HolyWants catalogs. It does not modify user data, place orders, or process payments.
+metadata:
+  categories: Shopping, Search
+icon: https://holywants.com/apple-touch-icon.png
+repoURL: https://holywants.com/explore
+runtime: remote
+remoteConfig:
+  fixedURL: https://holywants.com/mcp/catalog
