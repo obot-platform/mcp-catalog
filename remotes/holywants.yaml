@@ -1,0 +1,27 @@
+name: HolyWants
+entryKey: obot-holywants
+serverUserType: singleUser
+shortDescription: Save products from any store or social post, organize wishlists, and reserve gifts
+description: |
+  Save products from any online store or social post, organize personal and shared wishlists, track prices on supported stores (IKEA España and Pakt), browse friends' public pages, and reserve gifts without spoiling the surprise. See the official [HolyWants AI Agent setup guide](https://holywants.com/agent) for OAuth setup, supported clients, and tool documentation.
+
+  ## Features
+  - Save product links, social posts, and ideas into My Cart or themed wishlists
+  - Search, filter, tag, compare, and export saved items across currencies
+  - Monitor price watches on supported stores (currently IKEA España and Pakt)
+  - Browse friends' public pages and reserve gifts without notifying the recipient
+  - Interactive MCP Apps cards for reviewing saved items and wishlists
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **HolyWants Account**: Sign in through the OAuth 2.1 flow with your free HolyWants account
+
+  HolyWants is free today on the web and Chrome. It is not a store and never places orders or processes payments.
+metadata:
+  categories: Shopping, Productivity
+icon: https://holywants.com/apple-touch-icon.png
+repoURL: https://holywants.com/agent
+runtime: remote
+remoteConfig:
+  fixedURL: https://holywants.com/mcp
