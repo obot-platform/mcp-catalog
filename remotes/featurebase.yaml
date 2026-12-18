@@ -1,0 +1,20 @@
+name: Featurebase
+entryKey: obot-featurebase
+serverUserType: singleUser
+shortDescription: Search support conversations, review customer feedback and draft replies.
+description: |
+  Run customer support, analyze feedback at scale, and bring customer conversations and company history from Featurebase into your AI tools.
+
+  [Featurebase MCP server](https://help.featurebase.app/en/articles/6144007-featurebase-mcp-server)
+
+  ## What you'll need to connect
+
+  - A paid Featurebase plan and a teammate account. Actions use that teammate's role and permissions.
+  - OAuth with automatic client registration, authorization code, PKCE S256 and token refresh.
+metadata:
+  categories: Customer Support, Communication
+icon: https://feedback.featurebase.app/images/fav/android-chrome-512x512.png
+repoURL: https://help.featurebase.app/en/articles/6144007-featurebase-mcp-server
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.featurebase.app
