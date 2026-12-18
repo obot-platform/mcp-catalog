@@ -1,0 +1,26 @@
+name: Health Vietnam
+entryKey: obot-health-vietnam
+serverUserType: singleUser
+shortDescription: Search 8-language clinical guides and run WHO Asia-Pacific health calculators
+description: |
+  Search Health Vietnam's 8-language evidence-based medical reference directory and run 37 stateless WHO Asia-Pacific clinical calculators across 28 specialties and 961 A-Z health topics. See the [Health Vietnam MCP documentation](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) for client setup, available tools, and methodology links.
+
+  ## Features
+  - Search localized clinical guides, medical hubs, and topic knowledge graphs across `vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, and `my`
+  - Run 37 stateless clinical calculators and screeners (WHO Asia-Pacific BMI, CKD-EPI 2021 eGFR, FIB-4, AHA PREVENT, HOMA-IR, BHYT) with explicit methodology
+  - Look up bilingual Vietnamese/English healthcare job listings and career knowledge graphs
+
+  ## What you'll need to connect
+
+  **No account or API key required:** Connects publicly over Streamable HTTP with zero authentication.
+
+  **Read only:** Retrieves public reference guides, methodology definitions, and stateless calculation results without modifying external records.
+
+  Health Vietnam provides educational health reference information rather than medical advice, diagnosis, or treatment. Remote requests are sent to Health Vietnam's hosted server, so do not submit identifiable patient health information.
+metadata:
+  categories: Research, Life Sciences
+icon: https://github.com/healthvietnam.png
+repoURL: https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md
+runtime: remote
+remoteConfig:
+  fixedURL: https://healthvietnam.com/mcp
