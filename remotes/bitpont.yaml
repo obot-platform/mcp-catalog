@@ -1,0 +1,23 @@
+name: Bitpont
+entryKey: obot-bitpont
+serverUserType: singleUser
+shortDescription: Check token identities across networks and compare swap and bridge quotes
+description: |
+  Find the contract address and decimals for each token that shares a symbol on a network. Compare a swap or bridge estimate using the exact assets. See the [Bitpont MCP setup guide](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) for client configuration and tool permissions.
+
+  ## Features
+  - Look up a swap pair by network and return its Bitpont review page.
+  - Distinguish tokens with the same symbol by chain and address before requesting a quote.
+  - Inspect the inputs and permissions required for a route.
+
+  ## Getting started
+  Public discovery works without an API key or wallet. Try asking which USDC contracts appear in the Arbitrum bridge catalog. Keep results marked partial separate from confirmed routes.
+
+  Other tools can prepare or submit transactions. Review the requested permissions and keep signing and submission approvals enabled.
+metadata:
+  categories: Finance, Cryptocurrency
+icon: https://www.bitpont.com/assets/bitpont-mark.svg
+repoURL: https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/
+runtime: remote
+remoteConfig:
+  fixedURL: https://www.bitpont.com/api/v1/mcp
