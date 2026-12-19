@@ -3,7 +3,7 @@ entryKey: obot-rush
 serverUserType: singleUser
 shortDescription: Hand tasks to agents you define and get back pull requests, reports and files
 description: |
-  Hand a task to an agent you define on Rush and get back a pull request with checks, a report, files or an answer, with the record and cost of every run. See the [Rush MCP server documentation](https://getrush.ai/docs/concepts/mcp-server/) for setup and the full tool list.
+  Hand a task to an agent you define on Rush and get back a pull request with checks, a report, files or an answer, with the record and cost of every run. See the [Rush MCP server documentation](https://getrush.ai/docs/concepts/mcp-server/?utm_source=obot-catalog) for setup and the full tool list.
 
   ## Features
   - Start a task on Claude Code, Codex or OpenCode, optionally on a GitHub repository, branch or pull request
@@ -15,14 +15,14 @@ description: |
   ## What you'll need to connect
 
   **Required:**
-  - **Rush account**: Sign in at [getrush.ai](https://getrush.ai); authentication is handled through OAuth, with no API key
+  - **Rush account**: Sign in at [getrush.ai](https://getrush.ai/?utm_source=obot-catalog); authentication is handled through OAuth, with no API key
 
   **Optional:**
   - **Rush GitHub App**: Installed on a repository for tasks that work on its code
 metadata:
   categories: Developer Tools, DevOps, Productivity
 icon: https://getrush.ai/brand/phoenix-logo.png
-repoURL: https://getrush.ai/docs/concepts/mcp-server/
+repoURL: https://getrush.ai/docs/concepts/mcp-server/?utm_source=obot-catalog
 runtime: remote
 remoteConfig:
   fixedURL: https://api.phoenix.so/mcp
