@@ -1,0 +1,24 @@
+name: Peeve
+entryKey: obot-peeve
+serverUserType: singleUser
+shortDescription: Answer hand-offs, look up customers, work leads and manage your support workspace
+description: |
+  Work in Peeve from your AI assistant: answer and resolve customer hand-offs, look up a customer's history, work leads, check connectors and manage your team. See [Peeve's MCP setup guide](https://docs.peeve.ai/mcp/connect) for supported clients and sign-in.
+
+  Peeve is an AI customer support agent that replaces your help desk, or syncs with Zendesk, Freshdesk or Intercom for teams that keep theirs.
+
+  ## Features
+  - Read the hand-off inbox, reply to customers, resolve, assign and send to a helpdesk
+  - Look up conversations, sessions and contact history, and work leads
+  - Check and set up connectors, run custom tools, and manage webhooks
+  - Manage workspace settings, team, notifications and activity logs
+
+  ## What you'll need to connect
+
+  A Peeve account. Peeve uses OAuth 2.1 with PKCE and Dynamic Client Registration; the assistant works as you, with your role and permissions. No keys to copy.
+metadata:
+  categories: Customer Support, Communication, Productivity
+repoURL: https://docs.peeve.ai/mcp/overview
+runtime: remote
+remoteConfig:
+  fixedURL: https://mcp.peeve.ai/mcp
