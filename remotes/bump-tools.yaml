@@ -1,0 +1,26 @@
+name: Bump.fm Artist Audio & Rig Tools
+entryKey: obot-bump-tools
+serverUserType: singleUser
+shortDescription: Run 36 audio mastering, LUFS, cover art, stem prep, royalty audit, DJ, and guitar rig tools
+description: |
+  Master audio, inspect EBU R128 LUFS loudness, verify release readiness, generate cover art, prepare stems, audit music royalty CSVs, migrate DJ libraries, and calculate guitar rig physics through the [Bump.fm Tools MCP guide](https://tools.bump.fm/mcp). All 36 tools are also available free locally in the browser at [tools.bump.fm](https://tools.bump.fm), and 8 modular Agent Skills are published in the [Bump.fm MCP repository](https://github.com/BumpIntoPresent/bump-tools-mcp).
+
+  ## Features
+  - Measure EBU R128 LUFS loudness, true peak, tempo, key, stereo phase, and streaming normalization via Track Report, Quick Master, and LUFS Loudness Meter
+  - Verify distributor release readiness, generate split sheets, format 3000x3000 cover art, tag audio metadata, and convert lossless audio formats
+  - Run deterministic mix QC and STFT audio repair (MixTranslate speaker/REW acoustics, ZeroWUP de-hum/denoise/de-click, Fake-FLAC spectrogram checks)
+  - Audit DistroKid, TuneCore, CD Baby, LANDR, and RouteNote royalty CSVs, inspect Spotify playlist bot signals, build smart links, and watermark beats
+  - Convert DJ libraries across Rekordbox, Traktor, VirtualDJ, and CDJ USB, build live split click stems, tune 41 instruments, and validate pedalboard PSU and string tension physics
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Bump.fm Artist Account (Free)**: Sign in through OAuth 2.1 or a Bearer token from a free Bump.fm Artist Account at [tools.bump.fm/mcp](https://tools.bump.fm/mcp)
+
+metadata:
+  categories: Media, Design, Productivity
+icon: https://tools.bump.fm/brand/icon.png
+repoURL: https://tools.bump.fm/mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://tools.bump.fm/api/mcp
