@@ -1,0 +1,21 @@
+name: Dash
+entryKey: obot-dash
+serverUserType: singleUser
+shortDescription: Ask Dash to do work, schedule recurring tasks, and track goals across connected apps
+description: |
+  Ask Dash to do work in your connected apps and return the result to your AI client. See the [Dash MCP setup guide](https://dashpup.ai/help/use-dash-as-an-mcp-server/) for connection instructions.
+
+  ## Features
+  - Create and manage skills and scheduled tasks
+  - Save goals and check progress
+  - List the tools available through connected apps
+
+  ## What you'll need to connect
+  Sign in with OAuth as a member of a paid Dash workspace. Access depends on your workspace role. Write actions go through Dash's approval flow.
+metadata:
+  categories: Productivity, Collaboration
+icon: https://dashpup.ai/apple-touch-icon.png
+repoURL: https://github.com/dash-pup/dash-mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://api.dashpup.ai/mcp/platform
