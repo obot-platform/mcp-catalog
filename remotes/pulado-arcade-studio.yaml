@@ -1,0 +1,26 @@
+name: Pulado Arcade Studio
+entryKey: obot-pulado-arcade-studio
+shortDescription: Design, customize, play-test, and publish HTML5 browser arcade games
+description: |
+  Design, customize, play-test, and publish HTML5 browser arcade games in Pulado Arcade Studio. Browse your games, apply templates, edit players, enemies, levels, layers, power-ups, mods, audio, and graphics, generate AI art and music, inspect drafts in a real browser with sprite verification, and publish live `pulado.app` links. See the [Pulado MCP connection guide](https://www.pulado.com/connect) for setup and refresh instructions.
+
+  ## Features
+  - List and inspect your arcade games, specs, mechanics, scene profiles, mods, and builder chat history
+  - Search templates and built-in asset libraries, apply templates, or reset a draft to a preset
+  - Edit game settings, player attributes, enemies, levels, background layers, power-ups, sounds, graphics, cutscenes, and wardrobes
+  - Queue AI art, sprite, and music generations and track media job status
+  - Play-test drafts in a browser with sprite-orientation checks and publish finished games
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **Pulado Account**: Sign in through OAuth when connecting; actions apply to games owned by your account
+
+  AI builder turns and generated art or music consume Pulado credits. Tools such as `apply_template`, `reset_game`, `remove_level`, and `clear_slot` overwrite or remove draft content; review destructive edits before confirming.
+metadata:
+  categories: Gaming, Content Creation, Developer Tools
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/pulado-arcade-studio-mcp/main/assets/icon.png
+repoURL: https://www.pulado.com/connect
+runtime: remote
+remoteConfig:
+  fixedURL: https://www.pulado.com/mcp
