@@ -1,0 +1,25 @@
+name: RPG AI Selfie
+entryKey: obot-rpg-ai-selfie
+shortDescription: Create face-locked fantasy RPG portraits from selfies and track orders
+description: |
+  Manage selfie pools, browse character races, classes, scenes, and poses, generate face-locked fantasy RPG portraits, and check order statuses and output links in RPG AI Selfie. See the [RPG AI Selfie MCP connection guide](https://rpgaiselfie.com/connect) for setup instructions and account details.
+
+  ## Features
+  - List available fantasy races, classes, scenes, and poses for portrait generation
+  - List and create selfie pools and upload selfie photos via HTTPS URL or base64 data
+  - Generate custom fantasy RPG portrait orders from a selfie pool
+  - Inspect portrait orders, signed output links, recent generation jobs, and your gold balance
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **RPG AI Selfie Account**: Sign in through OAuth when connecting; actions are scoped to your account
+
+  Generating portraits spends gold from your account balance. Confirm before creating orders that consume gold.
+metadata:
+  categories: Image Generation, Gaming, Content Creation
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/rpg-ai-selfie-mcp/main/assets/icon.png
+repoURL: https://rpgaiselfie.com/connect
+runtime: remote
+remoteConfig:
+  fixedURL: https://rpgaiselfie.com/mcp
