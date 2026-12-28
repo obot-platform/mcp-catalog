@@ -1,0 +1,26 @@
+name: CyberStory AI
+entryKey: obot-cyberstory-ai
+shortDescription: Browse, draft, revise, and submit interactive fiction stories
+description: |
+  Browse published interactive fiction, create and revise story drafts from an idea, pick cover and scene art styles, and submit drafts for review in CyberStory AI. See the [CyberStory AI MCP connection guide](https://cyberstory.ai/connect) for setup instructions and client details.
+
+  ## Features
+  - Search published CyberStory stories by title, description, or genre with book and free-opening links
+  - List your own stories, publishing statuses, and recent reading adventures
+  - Create new story drafts from an idea and inspect or revise existing drafts
+  - Choose art styles for draft covers and scene images
+  - Submit finished drafts to the CyberStory review queue for publishing
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **CyberStory AI Account**: Sign in through OAuth when connecting; the assistant acts as your account
+
+  Drafting is free up to the daily draft limit. Submitting a story for review may consume Usage credits unless publishing is currently free for that draft—check draft status and confirm before submitting.
+metadata:
+  categories: Content Creation, Writing, Entertainment
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/cyberstory-ai-mcp/main/assets/icon.png
+repoURL: https://cyberstory.ai/connect
+runtime: remote
+remoteConfig:
+  fixedURL: https://cyberstory.ai/mcp
