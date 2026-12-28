@@ -1,0 +1,27 @@
+name: GridRocket Relay
+entryKey: obot-gridrocket-relay
+shortDescription: Compile Delphi and Free Pascal projects on a local Windows machine via remote relay
+description: |
+  Connect AI coding workflows to a local Windows Delphi or Free Pascal compiler over a remote outbound-only relay. List paired relays, inspect compiler versions and target platforms, upload zipped project sources, run builds, retrieve diagnostics and artifacts, or cancel jobs. See the [GridRocket Relay documentation](https://gridrocket.dev/relay) for connector setup, security model, and plan details.
+
+  ## Features
+  - List paired relay machines and check online availability
+  - Inspect reported Delphi or Free Pascal versions and target platforms before compiling
+  - Request short-lived upload URLs for project source zip archives
+  - Trigger remote compiles and inspect structured compiler errors, warnings, and build artifacts
+  - Cancel queued or running compile jobs
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **GridRocket Account & Relay Subscription**: Sign in through OAuth when connecting. Relay is available standalone ($9.99/month) or included with every paid GridRocket server
+  - **Paired Windows Connector & Compiler License**: Install the outbound-only connector on your Windows machine with your own licensed Delphi or Free Pascal compiler
+
+  Project zips and build outputs are accessed through short-lived links and deleted after 7 days. Compiling requires an online paired relay.
+metadata:
+  categories: Developer Tools, Build Tools, Cloud Infrastructure
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-relay-mcp/main/assets/icon.png
+repoURL: https://gridrocket.dev/relay
+runtime: remote
+remoteConfig:
+  fixedURL: https://gridrocket.dev/mcp/relay
