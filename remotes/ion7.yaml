@@ -1,0 +1,26 @@
+name: ion7
+entryKey: obot-ion7
+shortDescription: Build, preview, and publish Object Pascal and PHP web apps
+description: |
+  Create, inspect, build, preview, duplicate, and publish full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps with ion7. See the [ion7 agent integrations documentation](https://ion7.com/docs/agent-integrations) for setup instructions, authentication, and troubleshooting.
+
+  ## Features
+  - List available app runtimes (`fpc-httproute-htmx`, `php-htmx`) and your existing projects
+  - Inspect project summaries, build progress, open agent questions, pending plans, and turn reports
+  - Create or duplicate projects, send build requests, answer questions, approve plans, and stop running builds
+  - Ask read-only questions about how a project works without modifying it
+  - Retrieve preview links and publish working apps to public URLs
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **ion7 Account**: Sign in through OAuth when connecting; the assistant acts within your account permissions and cannot delete projects or change billing
+
+  Creating projects, sending change messages, approving plans, and certain follow-up answers consume ion7 agent credits. Asking read-only project questions is free up to a daily allowance.
+metadata:
+  categories: Developer Tools, App Development, Cloud Infrastructure
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/ion7-mcp/main/assets/icon.png
+repoURL: https://ion7.com/docs/agent-integrations
+runtime: remote
+remoteConfig:
+  fixedURL: https://ion7.com/mcp
