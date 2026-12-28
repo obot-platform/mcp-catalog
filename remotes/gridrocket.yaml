@@ -1,0 +1,26 @@
+name: GridRocket
+entryKey: obot-gridrocket
+shortDescription: Inspect cloud AI agent server plans, manage servers, and call deployed agents
+description: |
+  Browse available cloud AI agent server plans, inspect provisioned servers and health checks, launch, reboot, or destroy server machines, and send HTTP requests to deployed agents in GridRocket. See the [GridRocket MCP connection guide](https://gridrocket.dev/connect) for setup instructions and client details.
+
+  ## Features
+  - List available server plans across agent runtimes, operating systems, sizes, regions, and pricing
+  - List your rented GridRocket servers with plan, status, and machine address
+  - Inspect server health checks and uptime history
+  - Relaunch, reboot, or destroy the machine on one of your paid servers
+  - Send HTTP requests directly to a deployed agent with server-side token injection
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **GridRocket Account**: Sign in through OAuth when connecting; the assistant only sees resources allowed by your account
+
+  Some exposed test-harness tools are restricted to GridRocket administrators. Destroying a server machine permanently deletes data on that machine while keeping the paid server record so a fresh machine can be launched; review destructive actions carefully before confirming.
+metadata:
+  categories: Cloud Infrastructure, Developer Tools, DevOps
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/gridrocket-mcp/main/assets/icon.png
+repoURL: https://gridrocket.dev/connect
+runtime: remote
+remoteConfig:
+  fixedURL: https://gridrocket.dev/mcp
