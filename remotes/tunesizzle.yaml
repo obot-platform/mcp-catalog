@@ -1,0 +1,26 @@
+name: TuneSizzle
+entryKey: obot-tunesizzle
+shortDescription: Generate AI songs and music videos, browse catalogs, and manage your library
+description: |
+  Search published songs, read full lyrics and style tags, manage your music library, generate AI-produced songs and music videos, and retrieve release packages in TuneSizzle. See the [TuneSizzle MCP connection guide](https://tunesizzle.com/connect) for setup instructions and client details.
+
+  ## Features
+  - Search the public TuneSizzle song feed by title or style and inspect song prompts, lyrics, and metadata
+  - List songs in your library and publish or unpublish tracks
+  - Generate two AI-produced song versions from a text prompt and poll job progress
+  - Produce complete music videos for your songs and monitor rendering status
+  - Request Pro song release packages with credit quotes before generating missing artwork
+
+  ## What you'll need to connect
+
+  **Required:**
+  - **TuneSizzle Account**: Sign in through OAuth when connecting; actions are scoped to your account and credits
+
+  Searching the public feed and reading your library are free. Generating songs, producing music videos, and filling missing release-package artwork consume TuneSizzle credits from your balance.
+metadata:
+  categories: Music & Audio, Content Creation, Media
+icon: https://raw.githubusercontent.com/PeacekeeperMCP/tunesizzle-mcp/main/assets/icon.png
+repoURL: https://tunesizzle.com/connect
+runtime: remote
+remoteConfig:
+  fixedURL: https://tunesizzle.com/mcp
