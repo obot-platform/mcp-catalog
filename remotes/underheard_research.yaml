@@ -1,0 +1,26 @@
+name: Underheard Research
+entryKey: obot-underheard-research
+serverUserType: singleUser
+shortDescription: Set up AI-moderated interview studies and read what people said
+description: |
+  Set up AI-moderated interview studies, follow fieldwork, and read what people said, with the quotes behind each theme. See the [Underheard MCP guide](https://research.underheard.ai/docs/mcp) for setup steps and the full tool list.
+
+  ## Features
+  - Set up a study from a brief and edit its interview guide
+  - Follow fieldwork and see how many interviews are in
+  - Read reports, themes and the quotes behind them
+  - Search studies and records by name
+
+  ## What you'll need to connect
+
+  **Required:**
+  - An Underheard Research account
+
+  Sign in through OAuth, then choose the workspace and read or edit access. Anything that reaches people or spends credits waits for a confirmation in the Underheard app.
+metadata:
+  categories: Customer Research,Productivity
+icon: https://underheard.ai/apple-touch-icon.png
+repoURL: https://research.underheard.ai/docs/mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://research.underheard.ai/api/research/mcp
