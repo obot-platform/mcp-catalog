@@ -1,0 +1,114 @@
+name: ChronoVM
+entryKey: obot-chronovm
+serverUserType: singleUser
+shortDescription: Launch, fork, diff, and merge bare-metal Zen 5 Linux 6.12 KVM microVMs for AI agents
+description: |
+  Boot, fork, snapshot, diff, and merge hardware-isolated Linux 6.12 KVM microVMs on bare-metal AMD Zen 5 compute for parallel AI agent swarms, untrusted code execution, RL rollouts, and sub-millisecond Wasm checks. See the [ChronoVM MCP documentation](https://chronovm.com/docs/mcp) for setup, authentication, available tools, and open security proofs.
+
+  ## Features
+  - **MicroVM Lifecycle & Merkle CoW Branching**: Fork live memory and filesystem state (`vm_fork`, `vm_checkpoint`), run commands (`vm_exec`), live-scale vCPUs and RAM (`sandbox_scale`), and pause to $0/hr sleep (`vm_stop`)
+  - **Host-Side Diff & 3-Way Merge**: Inspect filesystem diffs in microseconds (`chronofs_diff`) and merge parallel agent branches without git worktree conflicts (`chronofs_merge`)
+  - **Tier-0 Wasm & GPU Telemetry**: Run fuel-metered sub-millisecond Wasm isolates (`wasm_run`) and inspect Blackwell GPU availability (`gpu_status`)
+  - **Zero-Auth Discovery & Trial**: Estimate swarm costs (`agent_swarm_cost_calculator`), inspect benchmarks (`playground_swarm_merge`), or self-provision a 24-hour trial key (`mint_agent_trial_key`) without an API key
+
+  ## What you'll need to connect
+
+  **Optional (for persistent microVMs & swarms):**
+  - **ChronoVM API Key**: Create a free workspace ($5 starter credit, $0/hr auto-sleep) at [chronovm.com/studio](https://chronovm.com/studio?tab=billing&mode=register&utm_source=obot) and mint a key under **API Keys**.
+  - You can also connect without an API key to use the 5 zero-auth discovery, benchmark, cost-estimation, and agent-trial tools.
+
+metadata:
+  categories: Cloud Infrastructure, Developer Tools, Sandboxes
+icon: https://chronovm.com/favicon.ico
+repoURL: https://chronovm.com/docs/mcp
+runtime: remote
+remoteConfig:
+  fixedURL: https://chronovm.com/mcp
+  headers:
+  - name: ChronoVM API Key
+    description: Optional ChronoVM API key (cvm_...) for persistent KVM microVMs and parallel swarms
+    key: Authorization
+    required: false
+    sensitive: true
+    prefix: "Bearer "
+toolPreview:
+- name: mint_agent_trial_key
+  description: "Zero-signup, zero-browser tool for AI agents: immediately mints a 24h scoped ChronoVM API key (`cvm_trk_*`) with $0.25 credit (~30+ sandbox runs, 1 concurrent 2-vCPU/2-GiB KVM microVM, 1/IP/24h) so you can start creating and executing real Linux 6.12 microVMs immediately without asking a human to visit a webpage."
+  params:
+    agent_name: "Optional agent identifier (e.g. claude-code, cursor, codex, openhands)"
+    purpose: "Optional brief workload tag (e.g. eval, coding, research)"
+- name: playground_wasm_erp
+  description: "Zero-signup live demo: execute a fuel-metered Tier 0 ChronoWasm isolate (<0.5 ms, $0 idle) and inspect latency/fuel."
+  params:
+    price_cents: "integer"
+    qty: "integer"
+- name: playground_swarm_merge
+  description: "Zero-signup live demo: inspect ChronoVM's verified Path A Zen 5 benchmarks (#1 CPU-Burst 93.98, #1 Burst TTI-10 99.93, #1 FS-IO 96.13, #1 AWS DAX 32.08 s, 97.9 GB/s STREAM Triad, 50 ms 3-way merge) vs E2B, Agent37, Daytona, and Modal."
+  params: {}
+- name: agent_swarm_cost_calculator
+  description: "Zero-signup tool: calculate exact monthly Agent Swarm compute cost on ChronoVM Builder ($29/mo w/ $30 credit) & Pro ($149/mo w/ $150 credit) vs Agent37, E2B, Daytona, and Modal for any swarm size."
+  params:
+    active_hours_per_day: "Active compute hours/day per agent (default 4; idle waits are $0/hr on ChronoVM)"
+    num_agents: "Parallel agents in swarm (default 20)"
+- name: get_pricing_and_pro_upgrade
+  description: "Zero-signup tool: return ChronoVM Free ($5 starter credit via 1-click GitHub OAuth), Builder ($29/mo w/ $30 credit, 8 VMs), Pro ($149/mo w/ $150 credit, 32 VMs, up to 32 vCPU / 64 GiB live SMP, Blackwell GPU teleport), and Scale plans plus checkout API instructions."
+  params: {}
+- name: wasm_run
+  description: "Execute a fuel-metered Tier 0 ChronoWasm capability isolate (<0.5 ms, zero sockets/FS, $0.50/1M calls). Built-ins: add, erp_order_total, material_shortage, json_echo_isolate."
+  params:
+    args: "array"
+    fuel_limit: "integer"
+    input: "string"
+    module: "string"
+    wasm_base64: "string"
+- name: sandbox_scale
+  description: "Dynamically scale a running Linux microVM UP or DOWN with ZERO reboot: live vCPU hotplug (up to 32 vCPU), real virtio-balloon RAM scaling (up to 64 GiB with host MADV_DONTNEED reclamation), network Mbps, and disk IOPS."
+  params:
+    disk_iops: "integer"
+    mem_mib: "integer"
+    net_mbps: "integer"
+    vcpus: "integer"
+    vm_id: "string"
+- name: vm_fork
+  description: "Fork a live Linux 6.12 KVM microVM (full RAM + ChronoFS disk) in ~2 ms (templates: base, coding-agent, smp-4vcpu, debian-glibc, ci-runner, web-preview)."
+  params:
+    template: "string"
+    vm_id: "string"
+- name: vm_exec
+  description: "Execute a shell command inside a live tenant-isolated Linux 6.12 microVM."
+  params:
+    cmd: "string"
+    vm_id: "string"
+- name: vm_checkpoint
+  description: "Capture an incremental hardware KVM dirty-page Merkle RAM+disk checkpoint in ~2-4 ms."
+  params:
+    ckpt_id: "string"
+    vm_id: "string"
+- name: vm_stop
+  description: "Stop and reclaim a running microVM."
+  params:
+    vm_id: "string"
+- name: chronofs_diff
+  description: "Compute a host-side O(log N) Merkle filesystem diff between two snapshots/VMs in ~9 microseconds without guest exec."
+  params:
+    base: "string"
+    target: "string"
+- name: chronofs_merge
+  description: "Perform a 3-way Merkle filesystem merge across parallel agent forks in ~50 ms without running git."
+  params:
+    base: "string"
+    left: "string"
+    right: "string"
+- name: simulation_run
+  description: "Run a 5-scenario deterministic CI simulation matrix across parallel forked microVMs."
+  params:
+    pr_ref: "string"
+    suite_id: "string"
+- name: rl_rollout
+  description: "Execute a Best-of-N RLVR/GRPO rollout across forked VMs and persist tenant-scoped DPO pairs."
+  params:
+    n: "integer"
+    task_id: "string"
+- name: gpu_status
+  description: "Inspect physical NVIDIA Blackwell GPU VRAM & teleport status (Pro/Scale/Enterprise plan)."
+  params: {}
